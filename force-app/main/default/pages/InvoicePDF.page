@@ -1,0 +1,10 @@
+<apex:page name="InvoicePDF" renderAs="pdf" standardController="Account">
+    <h1>Invoice for {!Account.Name}</h1>
+    <p>Street: {!Account.BillingStreet}</p>
+    <p>City: {!Account.BillingCity}</p>
+    <p>State: {!Account.BillingState}</p>
+    <p>Postal Code: {!Account.BillingPostalCode}</p>
+    <p>Country: {!Account.BillingCountry}</p>
+    
+    <p>Thank you for doing business with us!</p>
+</apex:page>
